@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Check out site
         uses: actions/checkout@v4
+      - name: Verify homepage
+        run: test -s index.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static files
